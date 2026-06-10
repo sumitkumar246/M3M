@@ -1,0 +1,166 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #0a0a0a,
+    #141414,
+    #0a0a0a
+  );
+
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+/* Golden Glow Effect */
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: -150px;
+  right: -100px;
+
+  width: 350px;
+  height: 350px;
+
+  background: rgba(212, 175, 55, 0.08);
+  filter: blur(100px);
+}
+
+.footer-top {
+  position: relative;
+  z-index: 2;
+
+  padding: 90px 8%;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+}
+
+.footer h2 {
+  color: #d4af37;
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.footer h3 {
+  color: #d4af37;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.footer p,
+.footer a {
+  color: #d8d8d8;
+  line-height: 1.9;
+}
+
+.footer a {
+  display: block;
+  margin-bottom: 12px;
+  transition: 0.3s ease;
+}
+
+.footer a:hover {
+  color: #d4af37;
+  transform: translateX(6px);
+}
+
+/* Social Icons */
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.footer-social a {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(212,175,55,.25);
+
+  color: #d4af37;
+  font-size: 18px;
+
+  transition: .4s;
+}
+
+.footer-social a:hover {
+  background: linear-gradient(
+    135deg,
+    #d4af37,
+    #f0d77a
+  );
+
+  color: #111;
+  transform: translateY(-6px);
+}
+
+/* Premium Button */
+
+.footer-btn {
+  display: inline-block;
+  margin-top: 25px;
+
+  padding: 15px 30px;
+  border-radius: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #d4af37,
+    #f0d77a
+  );
+
+  color: #111;
+  font-weight: 700;
+
+  transition: .4s;
+}
+
+.footer-btn:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(212,175,55,.35);
+}
+
+/* Bottom Bar */
+
+.footer-bottom {
+  text-align: center;
+
+  padding: 25px;
+
+  border-top: 1px solid rgba(212,175,55,.15);
+
+  color: #9d9d9d;
+  font-size: 14px;
+
+  background: rgba(255,255,255,.02);
+}
+
+/* Mobile */
+
+@media(max-width:900px) {
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-btn {
+    margin: 25px auto 0;
+  }
+}

@@ -1,0 +1,34 @@
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero-content h1,
+  .about-content h1,
+  .details-content h1,
+  .contact-info h1,
+  .enquiry-left h1 {
+    font-size: 38px !important;
+  }
+
+  .hero-buttons,
+  .project-actions {
+    flex-direction: column;
+  }
+
+  .luxury-grid,
+  .project-grid,
+  .gallery-grid,
+  .about,
+  .details-boxes,
+  .contact-container,
+  .enquiry-box,
+  .footer-container {
+    grid-template-columns: 1fr !important;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
