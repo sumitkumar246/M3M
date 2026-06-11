@@ -6,17 +6,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 70px;
   align-items: center;
-
   background:
-    radial-gradient(circle at top left,
-      rgba(212,175,55,.08),
-      transparent 35%),
-    linear-gradient(
-      135deg,
-      #0a0a0a,
-      #141414,
-      #0a0a0a
-    );
+    radial-gradient(circle at top left, rgba(18,60,105,.14), transparent 35%),
+    linear-gradient(120deg, #f6f8fc, #ffffff);
 }
 
 /* Image Section */
@@ -63,7 +55,7 @@
   font-size: 55px;
   line-height: 1.2;
 
-  color: white;
+  color: rgb(39, 35, 35);
 
   margin-bottom: 25px;
 }
@@ -73,7 +65,7 @@
 }
 
 .about-content p {
-  color: #d8d8d8;
+  color: #0c0808;
   line-height: 1.9;
   font-size: 17px;
 }
@@ -89,22 +81,18 @@
 }
 
 .stats div {
-  background: rgba(255,255,255,.04);
-
+  background: rgba(184, 175, 175, 0.04);
   border: 1px solid rgba(212,175,55,.15);
-
   padding: 25px;
   border-radius: 20px;
-
   text-align: center;
-
   transition: .4s;
 }
 
 .stats div:hover {
   transform: translateY(-8px);
 
-  background: rgba(212,175,55,.08);
+  background: rgba(31, 29, 24, 0.08);
 }
 
 .stats h2 {
@@ -114,7 +102,7 @@
 }
 
 .stats span {
-  color: #d8d8d8;
+  color: #070606;
 }
 
 /* Premium Button */

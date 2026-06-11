@@ -5,10 +5,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
-
   background:
-    radial-gradient(circle at top left, rgba(212,175,55,.08), transparent 35%),
-    linear-gradient(135deg, #0a0a0a, #141414, #0a0a0a);
+    radial-gradient(circle at top left, rgba(18,60,105,.14), transparent 35%),
+    linear-gradient(120deg, #f6f8fc, #ffffff);
 }
 
 .contact-tag {

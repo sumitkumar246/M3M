@@ -4,6 +4,10 @@ import "./Hero.css";
 function Hero() {
   return (
     <section className="hero">
+      <video autoPlay muted loop playsInline className="bg-video">
+    <source src="/videos/back.mp4" type="video/mp4" />
+  </video>
+
       <div className="hero-overlay"></div>
 
       <div className="hero-content">

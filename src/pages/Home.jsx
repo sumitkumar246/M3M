@@ -26,9 +26,6 @@ function Home() {
             <p>Transparent property advice with expert consultation.</p>
           </div>
         </div>
-      </section>
-
-      <section className="home-banner">
         <h2>Book Your Luxury Site Visit Today</h2>
         <p>Get exclusive property deals and expert support.</p>
         <Link to="/enquiry" className="home-btn">Enquire Now</Link>
