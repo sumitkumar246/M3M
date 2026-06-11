@@ -11,8 +11,8 @@ const projects = [
     img: "/images/luxary.png",
   },
   {
-    id: "Private Butani",
-    title: "Butani",
+    id: "Private Bhutani",
+    title: "Bhutani",
     location: "Panipat",
     price: "₹ 1.20 Cr* Onwards",
     type: "Premium Residences",

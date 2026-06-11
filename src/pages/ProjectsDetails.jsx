@@ -17,7 +17,7 @@ const projectsData = {
     ],
   },
 
-  "Private Butani": {
+  "Private Bhutani": {
     title: "M3M Crown",
     image: "/images/bhutani.png",
     price: "₹ 1.80 Cr*",
