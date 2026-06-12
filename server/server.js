@@ -8,12 +8,14 @@ dotenv.config();
 
 const app = express();
 
-app.use(
-  cors({
-    origin: "http://localhost:5173",
-    methods: ["GET", "POST"],
-  })
-);
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://m3-m.vercel.app"
+  ],
+  methods: ["GET", "POST"],
+}));
+
 
 app.use(express.json());
 
