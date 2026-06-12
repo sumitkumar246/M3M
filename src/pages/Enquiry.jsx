@@ -37,7 +37,7 @@ Message: ${formData.message}
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5000/api/enquiry", {
+      const response = await fetch("https://m3m-tlii.onrender.com/api/enquiry", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
