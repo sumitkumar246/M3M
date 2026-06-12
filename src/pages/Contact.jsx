@@ -73,10 +73,10 @@ Message: ${formData.message}
           message: "",
         });
       }
-    } catch (error) {
-      console.log(error);
-      alert("Something went wrong ❌");
-    }
+   } catch (error) {
+  console.log("Submit Error:", error);
+  alert("Backend URL ya CORS problem hai ❌");
+}
 
     setLoading(false);
   };
